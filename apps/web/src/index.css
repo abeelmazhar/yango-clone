@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* App defaults */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100;
+}
